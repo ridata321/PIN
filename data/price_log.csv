@@ -23569,3 +23569,49 @@ fetched_at,watch_id,from_airport,to_airport,depart,return_date,seat,price,curren
 2026-12-07 16:31:19+0700,SUB-SIN,SUB,SIN,2027-01-09,2027-01-16,economy,4601599,IDR,Indonesia AirAsia/AirAsia,04:00,10:20,1,230,,,google-flights,ok,
 2026-12-07 16:31:19+0700,SUB-SIN,SUB,SIN,2027-01-17,2027-01-24,economy,,IDR,,,,,,,,,error,FlightsNotFound: no flights found; received error
 2026-12-07 16:31:19+0700,SUB-SIN,SUB,SIN,2027-01-25,2027-02-01,economy,,IDR,,,,,,,,,error,FlightsNotFound: no flights found; received error
+2026-12-08 06:34:08+0700,DPS-MEL,DPS,MEL,2026-12-11,2026-12-25,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
+2026-12-08 06:34:08+0700,DPS-MEL,DPS,MEL,2026-12-19,2027-01-02,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
+2026-12-08 06:34:08+0700,DPS-MEL,DPS,MEL,2026-12-27,2027-01-10,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
+2026-12-08 06:34:08+0700,DPS-MEL,DPS,MEL,2027-01-04,2027-01-18,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
+2026-12-08 06:34:08+0700,DPS-MEL,DPS,MEL,2027-01-12,2027-01-26,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
+2026-12-08 06:34:08+0700,DPS-MEL,DPS,MEL,2027-01-20,2027-02-03,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
+2026-12-08 06:34:08+0700,DPS-MEL,DPS,MEL,2027-01-28,2027-02-11,economy,,IDR,,,,,,,,,error,FlightsNotFound: no flights found; received error
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2026-12-12,2026-12-26,economy,4255871,IDR,Scoot,19:30,13:10,1,425,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2026-12-20,2027-01-03,economy,10783289,IDR,Scoot,19:30,05:35,1,425,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2026-12-28,2027-01-11,economy,,IDR,,,,,,,,,error,FlightsNotFound: no flights found; received error
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-01-05,2027-01-19,economy,4800923,IDR,Scoot,19:30,11:00,1,435,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-01-13,2027-01-27,economy,5618256,IDR,Scoot,19:30,05:35,1,425,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-01-21,2027-02-04,economy,7325400,IDR,Scoot,09:50,05:35,1,425,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-01-29,2027-02-12,economy,,IDR,,,,,,,,,error,FlightsNotFound: no flights found; received error
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-02-06,2027-02-20,economy,4461551,IDR,Scoot,19:30,05:35,1,425,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-02-14,2027-02-28,economy,5618257,IDR,Scoot,19:30,05:35,1,425,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-02-22,2027-03-08,economy,5243135,IDR,Scoot,09:50,13:15,1,430,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-03-02,2027-03-16,economy,,IDR,,,,,,,,,error,FlightsNotFound: no flights found; received error
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-03-10,2027-03-24,economy,7664773,IDR,Scoot,19:30,05:35,1,425,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-03-18,2027-04-01,economy,7369022,IDR,Scoot,09:50,05:35,1,425,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-03-26,2027-04-09,economy,4844545,IDR,Scoot,19:30,13:10,1,425,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-04-03,2027-04-17,economy,5330380,IDR,Scoot,19:50,17:10,1,430,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-04-11,2027-04-25,economy,4548796,IDR,Scoot,19:50,17:10,1,430,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-04-19,2027-05-03,economy,6147713,IDR,Scoot,10:35,14:15,1,430,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-04-27,2027-05-11,economy,,IDR,,,,,,,,,error,FlightsNotFound: no flights found; received error
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-05-05,2027-05-19,economy,,IDR,,,,,,,,,error,FlightsNotFound: no flights found; received error
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-05-13,2027-05-27,economy,,IDR,,,,,,,,,error,AttributeError: 'NoneType' object has no attribute 'text'
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-05-21,2027-06-04,economy,,IDR,,,,,,,,,error,FlightsNotFound: no flights found; received error
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-05-29,2027-06-12,economy,4785328,IDR,Scoot,19:50,17:10,1,430,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-06-06,2027-06-20,economy,4106584,IDR,Scoot,19:50,17:10,1,430,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-06-14,2027-06-28,economy,,IDR,,,,,,,,,error,AttributeError: 'NoneType' object has no attribute 'text'
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-06-22,2027-07-06,economy,,IDR,,,,,,,,,error,FlightsNotFound: no flights found; received error
+2026-12-08 06:34:08+0700,SUB-TPE,SUB,TPE,2027-06-30,2027-07-14,economy,4548796,IDR,Scoot,19:50,11:45,1,430,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-KUL,SUB,KUL,2026-12-16,2026-12-23,economy,,IDR,,,,,,,,,error,FlightsNotFound: no flights found; received error
+2026-12-08 06:34:08+0700,SUB-KUL,SUB,KUL,2026-12-24,2026-12-31,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
+2026-12-08 06:34:08+0700,SUB-KUL,SUB,KUL,2027-01-01,2027-01-08,economy,2582999,IDR,Indonesia AirAsia,07:00,10:35,0,155,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-KUL,SUB,KUL,2027-01-09,2027-01-16,economy,2176441,IDR,Indonesia AirAsia,04:00,07:35,0,155,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-KUL,SUB,KUL,2027-01-17,2027-01-24,economy,2079403,IDR,Indonesia AirAsia,16:45,20:25,0,160,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-KUL,SUB,KUL,2027-01-25,2027-02-01,economy,2446441,IDR,Indonesia AirAsia,07:00,10:35,0,155,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-SIN,SUB,SIN,2026-12-09,2026-12-16,economy,3797624,IDR,Lion/Batik Air,11:05,20:30,1,195,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-SIN,SUB,SIN,2026-12-17,2026-12-24,economy,,IDR,,,,,,,,,error,FlightsNotFound: no flights found; received error
+2026-12-08 06:34:08+0700,SUB-SIN,SUB,SIN,2026-12-25,2027-01-01,economy,5322541,IDR,Indonesia AirAsia/AirAsia,04:00,10:20,1,230,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-SIN,SUB,SIN,2027-01-02,2027-01-09,economy,6056391,IDR,Malaysia Airlines,10:00,18:35,1,235,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-SIN,SUB,SIN,2027-01-10,2027-01-17,economy,4994391,IDR,Malaysia Airlines,18:05,00:30,1,230,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-SIN,SUB,SIN,2027-01-18,2027-01-25,economy,4994391,IDR,Malaysia Airlines,10:00,16:40,1,235,,,google-flights,ok,
+2026-12-08 06:34:08+0700,SUB-SIN,SUB,SIN,2027-01-26,2027-02-02,economy,5268391,IDR,Malaysia Airlines,15:50,00:30,1,230,,,google-flights,ok,
