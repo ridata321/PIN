@@ -24578,3 +24578,40 @@ fetched_at,watch_id,from_airport,to_airport,depart,return_date,seat,price,curren
 2026-12-26 17:48:08+0700,SUB-SIN,SUB,SIN,2027-01-13,2027-01-20,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
 2026-12-26 17:48:08+0700,SUB-SIN,SUB,SIN,2027-01-21,2027-01-28,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
 2026-12-26 17:48:08+0700,SUB-SIN,SUB,SIN,2027-01-29,2027-02-05,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
+2026-12-27 05:37:30+0700,DPS-MEL,DPS,MEL,2026-12-29,2027-01-12,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
+2026-12-27 05:37:30+0700,DPS-MEL,DPS,MEL,2027-01-06,2027-01-20,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
+2026-12-27 05:37:30+0700,DPS-MEL,DPS,MEL,2027-01-14,2027-01-28,economy,,IDR,,,,,,,,,error,AttributeError: 'NoneType' object has no attribute 'text'
+2026-12-27 05:37:30+0700,DPS-MEL,DPS,MEL,2027-01-22,2027-02-05,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
+2026-12-27 05:37:30+0700,DPS-MEL,DPS,MEL,2027-01-30,2027-02-13,economy,,IDR,,,,,,,,,error,AttributeError: 'NoneType' object has no attribute 'text'
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-01-02,2027-01-16,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-01-10,2027-01-24,economy,,IDR,,,,,,,,,error,AttributeError: 'NoneType' object has no attribute 'text'
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-01-18,2027-02-01,economy,,IDR,,,,,,,,,error,AttributeError: 'NoneType' object has no attribute 'text'
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-01-26,2027-02-09,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-02-03,2027-02-17,economy,4255871,IDR,Scoot,19:30,05:35,1,425,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-02-11,2027-02-25,economy,4903763,IDR,Scoot,09:50,11:00,1,435,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-02-19,2027-03-05,economy,4903763,IDR,Scoot,19:30,05:35,1,425,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-02-27,2027-03-13,economy,7119720,IDR,Scoot,19:30,05:35,1,425,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-03-07,2027-03-21,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-03-15,2027-03-29,economy,6687792,IDR,Scoot,09:50,11:00,1,435,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-03-23,2027-04-06,economy,,IDR,,,,,,,,,error,FlightsNotFound: no flights found; received error
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-03-31,2027-04-14,economy,,IDR,,,,,,,,,error,FlightsNotFound: no flights found; received error
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-04-08,2027-04-22,economy,5330380,IDR,Scoot,08:35,05:45,1,430,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-04-16,2027-04-30,economy,6332825,IDR,Scoot,19:50,14:15,1,430,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-04-24,2027-05-08,economy,4579648,IDR,Scoot,19:50,05:45,1,430,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-05-02,2027-05-16,economy,4343116,IDR,Scoot,19:50,05:45,1,430,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-05-10,2027-05-24,economy,7412645,IDR,Scoot,10:35,14:15,1,430,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-05-18,2027-06-01,economy,,IDR,,,,,,,,,error,FlightsNotFound: no flights found; received error
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-05-26,2027-06-09,economy,5942033,IDR,Scoot,19:50,05:45,1,430,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-06-03,2027-06-17,economy,4991008,IDR,Scoot,08:35,05:45,1,430,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-06-11,2027-06-25,economy,,IDR,,,,,,,,,error,AttributeError: 'NoneType' object has no attribute 'text'
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-06-19,2027-07-03,economy,,IDR,,,,,,,,,error,AttributeError: 'NoneType' object has no attribute 'text'
+2026-12-27 05:37:30+0700,SUB-TPE,SUB,TPE,2027-06-27,2027-07-11,economy,4343116,IDR,Scoot,19:50,17:10,1,430,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-KUL,SUB,KUL,2027-01-01,2027-01-08,economy,3114000,IDR,Indonesia AirAsia,10:20,13:55,0,155,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-KUL,SUB,KUL,2027-01-09,2027-01-16,economy,2266589,IDR,Indonesia AirAsia,16:45,20:25,0,160,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-KUL,SUB,KUL,2027-01-17,2027-01-24,economy,2587349,IDR,Indonesia AirAsia,16:45,20:25,0,160,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-KUL,SUB,KUL,2027-01-25,2027-02-01,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
+2026-12-27 05:37:30+0700,SUB-SIN,SUB,SIN,2026-12-28,2027-01-04,economy,7527780,IDR,Lion/Batik Air,11:05,20:30,1,195,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-SIN,SUB,SIN,2027-01-05,2027-01-12,economy,4911691,IDR,Malaysia Airlines,15:50,09:05,1,235,,,google-flights,ok,
+2026-12-27 05:37:30+0700,SUB-SIN,SUB,SIN,2027-01-13,2027-01-20,economy,,IDR,,,,,,,,,error,AttributeError: 'NoneType' object has no attribute 'text'
+2026-12-27 05:37:30+0700,SUB-SIN,SUB,SIN,2027-01-21,2027-01-28,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
+2026-12-27 05:37:30+0700,SUB-SIN,SUB,SIN,2027-01-29,2027-02-05,economy,,IDR,,,,,,,,,error,IndexError: list index out of range
